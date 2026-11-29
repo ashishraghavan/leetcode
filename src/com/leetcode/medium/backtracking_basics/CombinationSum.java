@@ -6,10 +6,11 @@ import java.util.List;
 
 //#39
 //refer https://share.gemini.google/OEPgyxfmMZgN for explanation!!!
+//also refer this gemini canvas - https://share.gemini.google/EA1ex2Vq1vYu for visualization of program flow!
 public class CombinationSum {
     public static void main(String[] args) {
-        //int[] candidates = new int[]{2,3,6,7};
-        int[] candidates = new int[]{2,3,7};
+        int[] candidates = new int[]{2,3,6,7};
+        //int[] candidates = new int[]{2,3,7};
         int target = 7;
         System.out.println(combinationSum(candidates,target));
     }
